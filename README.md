@@ -11,7 +11,7 @@ Titles containing "summer" but neither "spring" nor "winter" are assigned to Sum
 - 🛂 Does not offer sponsorship
 - 🇺🇸 Requires U.S. citizenship
 
-Last updated: 2026-12-29 | Winter 2027: 96 | Summer 2027: 449 | Later terms: 14
+Last updated: 2026-12-29 | Winter 2027: 97 | Summer 2027: 437 | Later terms: 14
 
 Jump to:
 - [Winter 2027](#winter-2027): [Software engineering](#winter-2027-software-engineering) | [Data science](#winter-2027-data-science) | [Cyber security](#winter-2027-cyber-security) | [Hardware engineering](#winter-2027-hardware-engineering) | [Fintech](#winter-2027-fintech) | [Summer](#winter-2027-summer)
@@ -22,10 +22,11 @@ Jump to:
 
 <a id="winter-2027-software-engineering"></a>
 
-### Software engineering (41)
+### Software engineering (43)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| Motorola Solutions | Intern Linux Platform Engineer | Krakow, Poland |  | 2026-12-29 | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531" target="_blank" rel="noopener noreferrer">Apply</a> |
 | KiddeFenwal | Embedded Software Engineering Co-op Intern | Ashland, MA |  | 2026-12-28 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&amp;jobId=9207647236822_44&amp;requisitionId=9207647236822_44" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Oclc | Software Engineer Intern | Dublin, OH / Hybrid |  | 2026-12-28 | <a href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994" target="_blank" rel="noopener noreferrer">Apply</a> |
 | State Street | Software Engineering Intern - Full-time Internship (Jan - June 2027) | Quincy, Massachusetts | $41,600 - $65,000 Annual | 2026-12-28 | <a href="https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -60,6 +61,7 @@ Jump to:
 | Siemens | Software Developer Intern - Lifecycle Collaboration Software | Mason, OH | 18 - 50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/531442" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Siemens | Software Development Intern - LCS | Mason, OH | 18 - 50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/526187" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Siemens | Software Development Intern - LCS | Mason, OH | 18 - 50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/532095" target="_blank" rel="noopener noreferrer">Apply</a> |
+| ZOLL Medical | Software Engineering Intern | Chelmsford, MA |  | 2026-12-24 | <a href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Delta Dental | Internship - Application Development | Okemos, MI |  | 2026-12-23 | <a href="https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586" target="_blank" rel="noopener noreferrer">Apply</a> |
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN, US MN Minneapolis Office |  | 2026-12-23 | <a href="https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -70,7 +72,7 @@ Jump to:
 
 <a id="winter-2027-data-science"></a>
 
-### Data science (54)
+### Data science (53)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -116,9 +118,8 @@ Jump to:
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) |  | 2026-12-23 | <a href="https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Engelhart | NA Power & Gas Research Internship | Houston, TX, Houston, Texas |  | 2026-12-23 | <a href="https://job-boards.greenhouse.io/engelhart/jobs/8511545" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Techo-Bloc | Data Engineering Intern | Saint-Hubert, Longueuil, QC, Canada |  | 2026-12-23 | <a href="https://jobs.smartrecruiters.com/techo-bloc/744000168741929" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | $2,200.68 - $2,288.52 | 2026-12-23 | <a href="https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Dow Jones | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona |  | 2026-12-23 | <a href="https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56889" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Moss & Associates | Data Analytics Spring Internship | Fort Lauderdale, FL, FORT LAUDERDALE, FL |  | 2026-12-23 | <a href="https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | $2,200.68 - $2,288.52 | 2026-12-23 | <a href="https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | HCompany | Research Intern | London, UK |  | 2026-12-23 | <a href="https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true" target="_blank" rel="noopener noreferrer">Apply</a> |
 | HCompany | Research Intern - PhD, Reinforcement Learning Team | London, UK |  | 2026-12-23 | <a href="https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application?embed=true" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Thomson Reuters | Research Engineer Intern | Toronto, ON, Canada | $48,700.00 CAD - $48,700.00 CAD | 2026-12-23 | <a href="https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -147,17 +148,18 @@ Jump to:
 | Siemens | Software Developer Intern | Burlington, MA | $18 - $50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/531804" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote in USA | $18 - $50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/532871" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | $2,200.68 - $2,288.52 | 2026-12-23 | <a href="https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Delta Dental | Internship - Application Development | Okemos, MI |  | 2026-12-23 | <a href="https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586" target="_blank" rel="noopener noreferrer">Apply</a> |
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN, US MN Minneapolis Office |  | 2026-12-23 | <a href="https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | $2,200.68 - $2,288.52 | 2026-12-23 | <a href="https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Synopsys | AI Intern | Sunnyvale, CA | $34- $41/hr | 2026-12-22 | <a href="https://synopsys.avature.net/careers/JobDetail/20168" target="_blank" rel="noopener noreferrer">Apply</a> |
 
 <a id="winter-2027-hardware-engineering"></a>
 
-### Hardware engineering (24)
+### Hardware engineering (26)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| Motorola Solutions | Intern Linux Platform Engineer | Krakow, Poland |  | 2026-12-29 | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Ifm US | AI Research Intern - Product | Sunnyvale, CA | $100,000 – $140,000/year | 2026-12-28 | <a href="https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Murata Americas | Analog Design Intern | San Diego, CA |  | 2026-12-28 | <a href="https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Murata Americas | Analog Mixed-Signal ASIC Automation/Characterization Intern | Austin, TX | USD 25.63 – 48.60 per hour | 2026-12-28 | <a href="https://jobs.murata.com/pSemi/job/Austin-Intern,-Analog-Mixed-Signal-ASIC-AutomationCharacterization-Spring-2027-TX-73301/1439670400/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -180,15 +182,17 @@ Jump to:
 | Siemens | 3D Tech Intern | Huntsville, AL | $18 - $50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/532094" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Siemens | Cross-Domain Manufacturing Systems Engineering Intern - T&I | Detroit, MI, Wilsonville, OR | 18 - 50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/519896" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Dedicated Computing | Component Engineering Intern - BOM Change and Lifecycle | Waukesha, WI |  | 2026-12-24 | <a href="https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9" target="_blank" rel="noopener noreferrer">Apply</a> |
+| ZOLL Medical | Software Engineering Intern | Chelmsford, MA |  | 2026-12-24 | <a href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Synopsys | Agentic AI for Digital Implementation Intern | Sunnyvale, CA |  | 2026-12-22 | <a href="https://synopsys.avature.net/careers/JobDetail/20153" target="_blank" rel="noopener noreferrer">Apply</a> |
 
 <a id="winter-2027-fintech"></a>
 
-### Fintech (38)
+### Fintech (39)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| Motorola Solutions | Intern Linux Platform Engineer | Krakow, Poland |  | 2026-12-29 | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Ifm US | AI Research Intern - Product | Sunnyvale, CA | $100,000 – $140,000/year | 2026-12-28 | <a href="https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Lactalis | Category Management & Insights Intern | Longueuil, QC, Canada |  | 2026-12-28 | <a href="https://jobs.lactalisexperience.fr/LactalisCanada/job/Longueuil-DC-Category-Management-&amp;-Insights-Intern-Summer-2027-8-months-Queb-J4G-2V2/1468422533/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Trace3 | Program Management Intern | Colorado Springs, CO |  | 2026-12-28 | <a href="https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -221,9 +225,9 @@ Jump to:
 | Royal Bank of Canada | Client Advisor Intern | VANCOUVER, British Columbia, Canada |  | 2026-12-24 | <a href="https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/VANCOUVER-British-Columbia-Canada/Client-Advisor-Intern_R-0000196109" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) |  | 2026-12-23 | <a href="https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Engelhart | NA Power & Gas Research Internship | Houston, TX, Houston, Texas |  | 2026-12-23 | <a href="https://job-boards.greenhouse.io/engelhart/jobs/8511545" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | $2,200.68 - $2,288.52 | 2026-12-23 | <a href="https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Delta Dental | Internship - Application Development | Okemos, MI |  | 2026-12-23 | <a href="https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586" target="_blank" rel="noopener noreferrer">Apply</a> |
 | SPS Commerce | Software Engineer Intern | Minneapolis, MN, US MN Minneapolis Office |  | 2026-12-23 | <a href="https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Government of Nova Scotia | Agricultural Data Solutions Intern | Bible Hill, NS, Canada | $2,200.68 - $2,288.52 | 2026-12-23 | <a href="https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | HCompany | Research Intern - PhD, Reinforcement Learning Team | London, UK |  | 2026-12-23 | <a href="https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application?embed=true" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Encepta | Data Architecture Co-op | Burnaby, BC, Canada |  | 2026-12-22 | <a href="https://encepta.bamboohr.com/careers/190/" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Encepta | Software Developer Co-op | Burnaby, BC, Canada |  | 2026-12-22 | <a href="https://encepta.bamboohr.com/careers/189/" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -266,10 +270,11 @@ Jump to:
 
 <a id="summer-2027-software-engineering"></a>
 
-### Software engineering (155)
+### Software engineering (156)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| Motorola Solutions | Intern Linux Platform Engineer | Krakow, Poland |  | 2026-12-29 | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH |  | 2026-12-29 | <a href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | $23 - $23 an hour | 2026-12-28 | <a href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Boston Children's Hospital | Software Engineer Intern | Boston, MA | $15.00-$22.98 Hourly | 2026-12-28 | <a href="https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&amp;siteid=5839&amp;PageType=JobDetails&amp;jobid=3777762" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -396,14 +401,14 @@ Jump to:
 | Beli | Software Engineer Intern - Summer 2027 | New York City |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Public Service Enterprise Group | IT Intern - EAPS Integration | Newark, NJ | $ 38,100 - $ 57,200 | 2026-12-24 | <a href="https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI |  | 2026-12-24 | <a href="https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" target="_blank" rel="noopener noreferrer">Apply</a> |
-| FOX Corporation | Summer 2027 FOX Technology Internship Program - Los Angeles, CA | Los Angeles, California, USA | $20.00-30.00 per hour | 2026-12-24 | <a href="https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Software Engineer Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Web Applications Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | AI/Data Science Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Software AI Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Software AI Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1" target="_blank" rel="noopener noreferrer">Apply</a> |
+| ZOLL Medical | Software Engineering Intern | Chelmsford, MA |  | 2026-12-24 | <a href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Soti | Software Developer Intern (DevOps) (May 2027 12 Months) | Mississauga, ON, Canada, Mississauga, Canada – Meadowvale Office (HQ) | $55,000 CAD annually | 2026-12-24 | <a href="https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" target="_blank" rel="noopener noreferrer">Apply</a> |
 | CLO Virtual Fashion | R&D Intern | United States |  | 2026-12-24 | <a href="https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Kepler Communications | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | $29.75 to $39.00 CAD | 2026-12-23 | <a href="https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Intera | Environmental Science Intern - Data Management & Technology | Richland, WA | $20 per hour | 2026-12-23 | <a href="https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -428,7 +433,7 @@ Jump to:
 
 <a id="summer-2027-data-science"></a>
 
-### Data science (226)
+### Data science (215)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -477,15 +482,7 @@ Jump to:
 | Bank of Montreal | Agile Center of Excellence, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada, Toronto, ON, CAN | $40,500.00 - $80,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | $45,000.00 - $95,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-2" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada, Toronto, ON, CAN | $55,500.00 - $120,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - FCRS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - GPCS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333558-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | S&P Global Energy Summer Intern - (Commercial and CX team) - Houston | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----Houston_333574-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | S&P Global Energy Summer Intern - (Commercial and CX team) - New York | US - NY NYC - 55 WATER ST |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---NY-NYC---55-WATER-ST/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----New-York_333572-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Consulting (IMPACT) - Houston | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Consulting--IMPACT----Houston_333566-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - ETSS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - GPCS (IMPACT) | US - DC - WASHINGTON 1200 G STREET |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Product (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Product--IMPACT-_333565-2" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Upstream (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Baker Hughes | Intern - Modelling and Data Analytics - 2027 | GB-HA-FARNBOROUGH-107 RANGE ROAD |  | 2026-12-28 | <a href="https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444" target="_blank" rel="noopener noreferrer">Apply</a> |
 | CareSource | 2027 Summer Internship Program - Finance and Business Analytics Intern | Remote | $42,000.00 - $67,300.00 | 2026-12-28 | <a href="https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Finance-and-Business-Analytics-Intern_R14479" target="_blank" rel="noopener noreferrer">Apply</a> |
 | CareSource | 2027 Summer Internship Program - IT Encounter modernization and Automation | Remote in USA, Remote | $42,000.00 - $67,300.00 | 2026-12-28 | <a href="https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786" target="_blank" rel="noopener noreferrer">Apply</a> |
 | ASRC Federal | Electronics Technician Intern | Michigan | $20.00 per hour | 2026-12-28 | <a href="https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -509,6 +506,7 @@ Jump to:
 | OceanFirst Bank | Data and Engineering Intern - Data and Engineering | Red Bank, NJ |  | 2026-12-27 | <a href="https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Geronimo Power | Meteorology Performance Analysis Intern | Bloomington, MN |  | 2026-12-27 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&amp;jobId=9201661284513_1&amp;requisitionId=9201661284513_1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Plymouth Rock Assurance | Data Science Intern | Boston, MA |  | 2026-12-27 | <a href="https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Semtech | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON |  | 2026-12-27 | <a href="https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767" target="_blank" rel="noopener noreferrer">Apply</a> |
 | CLEAR - Corporate | Brand Protection & Security Intelligence Intern | New York, New York, United States | $45 per hour | 2026-12-27 | <a href="https://job-boards.greenhouse.io/clear/jobs/8506274" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Clear | Conversational AI & Member Experience Intern | New York, New York, United States | $26 per hour | 2026-12-27 | <a href="https://job-boards.greenhouse.io/clear/jobs/8507036" target="_blank" rel="noopener noreferrer">Apply</a> |
 | CLEAR - Corporate | Strategic Operations Intern | New York, New York, United States | $26 per hour | 2026-12-27 | <a href="https://job-boards.greenhouse.io/clear/jobs/8506278" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -605,8 +603,6 @@ Jump to:
 | Beli | Data Science Intern - Summer 2027 | New York City |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/Beli/25876312-d48f-4464-bf22-3080b0ed9187" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA |  | 2026-12-24 | <a href="https://apply.workable.com/evolv-technology/j/D87892FB3B/apply" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Summit Credit Union | Data Analyst Intern | Cottage Grove, WI |  | 2026-12-24 | <a href="https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Elevance Health | Summer 2027 Training Coordinator Intern | IN-INDIANAPOLIS, 220 VIRGINIA AVE |  | 2026-12-24 | <a href="https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Summer-2027-Training-Coordinator-Intern_JR215977" target="_blank" rel="noopener noreferrer">Apply</a> |
-| FOX Corporation | Summer 2027 FOX Technology Internship Program - Los Angeles, CA | Los Angeles, California, USA | $20.00-30.00 per hour | 2026-12-24 | <a href="https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Mastercard | Associate Consultant Intern (Strategy & Marketing), Summer 2027 – Athens, Greece | Athens, Greece |  | 2026-12-24 | <a href="https://mastercard.wd1.myworkdayjobs.com/Campus/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Software Engineer Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Web Applications Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -617,8 +613,6 @@ Jump to:
 | Guardant Health | Security Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Security-Intern_R-101714-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Software AI Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Software AI Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Hewlett Packard (HP) | Business Intelligence & Data Analytics Intern | Sant Cugat del Valles, Barcelona, Spain |  | 2026-12-24 | <a href="https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Hewlett Packard (HP) | Project Management & Business Analytics Intern | Sant Cugat del Valles, Barcelona, Spain |  | 2026-12-24 | <a href="https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Project-Management---Business-Analytics-Intern_UNI4153-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Hewlett Packard (HP) | Business Intelligence & Data Analytics Intern | Sant Cugat del Valles, Barcelona, Spain |  | 2026-12-24 | <a href="https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522-2" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Hewlett Packard (HP) | Project Management & Business Analytics Intern | Sant Cugat del Valles, Barcelona, Spain |  | 2026-12-24 | <a href="https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Project-Management---Business-Analytics-Intern_UNI4153" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Meijer | Data Science Intern - Summer 2027 | Grand Rapids, MI |  | 2026-12-24 | <a href="https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -661,7 +655,7 @@ Jump to:
 
 <a id="summer-2027-cyber-security"></a>
 
-### Cyber security (69)
+### Cyber security (66)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -676,7 +670,6 @@ Jump to:
 | Doosan | Embedded Software Engineer Intern | Bismarck, ND, Fargo, ND | $23.00 - $26.00 per hour | 2026-12-28 | <a href="https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Trace3 | Program Management Intern | Colorado Springs, CO |  | 2026-12-28 | <a href="https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Ingersoll Rand | AI SAP Center of Excellence Intern | Davidson, NC |  | 2026-12-28 | <a href="https://careers.irco.com/job/Davidson-AI-SAP,-COE-Intern-NC-28036/1461119800/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Manhattan Associates | CXO Co-Op - Summer (May 2027) | Atlanta, GA |  | 2026-12-28 | <a href="https://manh.wd5.myworkdayjobs.com/campus/job/Atlanta-GA/CXO-Co-Op---Summer--May-2027-_16873" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | $45,000.00 - $95,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada, Toronto, ON, CAN | $45,000.00 - $100,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-2" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada, Toronto, ON, CAN | $45,000.00 - $100,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-2" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -717,14 +710,12 @@ Jump to:
 | Siemens | Software Developer Intern | Burlington, MA | $18 - $50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/531804" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote in USA | $18 - $50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/532871" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Stanford University | Research in Energy of Computing in AI & Scientific Applications Intern | Menlo Park, CA |  | 2026-12-25 | <a href="https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" target="_blank" rel="noopener noreferrer">Apply</a> |
-| FOX Corporation | Summer 2027 FOX Technology Internship Program - Los Angeles, CA | Los Angeles, California, USA | $20.00-30.00 per hour | 2026-12-24 | <a href="https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Mastercard | Associate Consultant Intern (Strategy & Marketing), Summer 2027 – Athens, Greece | Athens, Greece |  | 2026-12-24 | <a href="https://mastercard.wd1.myworkdayjobs.com/Campus/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Performance Analytics Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Security Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Security-Intern_R-101713-2" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Security Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Security-Intern_R-101714-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Hewlett Packard (HP) | Business Intelligence & Data Analytics Intern | Sant Cugat del Valles, Barcelona, Spain |  | 2026-12-24 | <a href="https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Hewlett Packard (HP) | Business Intelligence & Data Analytics Intern | Sant Cugat del Valles, Barcelona, Spain |  | 2026-12-24 | <a href="https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-Intelligence---Data-Analytics-Intern_UNI4522-2" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | 665 Clyde Avenue, Mountain View, CA, USA | $44 - $63 USD | 2026-12-23 | <a href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Samsung Research America | 2027 Summer Intern, Agentic Browser Research Engineer | Mountain View, CA, 665 Clyde Avenue, Mountain View, CA, USA | $44 - $63 USD | 2026-12-23 | <a href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Neurocrine Biosciences | Data Platform Intern | US CA San Diego | $21.00-$28.12 | 2026-12-23 | <a href="https://neurocrine.wd5.myworkdayjobs.com/Neurocrinecareers/job/US-CA-San-Diego/Data-Platform-Intern_R7596" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -737,20 +728,22 @@ Jump to:
 
 <a id="summer-2027-hardware-engineering"></a>
 
-### Hardware engineering (76)
+### Hardware engineering (80)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| Motorola Solutions | Intern Linux Platform Engineer | Krakow, Poland |  | 2026-12-29 | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Ifm US | AI Research Intern - Product | Sunnyvale, CA | $100,000 – $140,000/year | 2026-12-28 | <a href="https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8" target="_blank" rel="noopener noreferrer">Apply</a> |
 | IBM | Hardware Developer Intern | Tucson, AZ |  | 2026-12-28 | <a href="https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Miller Industries, LLC | Software Development Intern | Fenton, MI |  | 2026-12-28 | <a href="https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&amp;id=8a78859fa2397f4601a299e8673c5d3f" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Doosan | Embedded Software Engineer Intern | Bismarck, ND, Fargo, ND | $23.00 - $26.00 per hour | 2026-12-28 | <a href="https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Leonardo DRS | Embedded Software Engineer Intern | Goleta, CA | 48,436.00/year | 2026-12-28 | <a href="https://careers.leonardodrs.com/job/Goleta-Embedded-Software-Engineer-Intern-CA-93117/1460438200/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Intel | AI Software Engineering Summer Intern | US, Arizona, Phoenix | $133,498.00-$133,502.00 | 2026-12-28 | <a href="https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283" target="_blank" rel="noopener noreferrer">Apply</a> |
-| ABB | Manufacturing Engineering Intern - Summer 2027 | USA, NJ, Hackettstown | $20 - $34 per hour | 2026-12-28 | <a href="https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NJ-Hackettstown/Manufacturing-Engineering-Intern---Summer-2027_JR00044977" target="_blank" rel="noopener noreferrer">Apply</a> |
+| TTM Technologies | Mechanical Engineering Intern - Summer 2027 | Syracuse, NY | $33,319 - $49,978 | 2026-12-28 | <a href="https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Mechanical-Engineering-Intern---Summer-2027_R19703" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Draper | Acoustic and Vibration Technologies Intern (Summer 2027) | Cambridge, MA |  | 2026-12-28 | <a href="https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | ASRC Federal | Electronics Technician Intern | Michigan | $20.00 per hour | 2026-12-28 | <a href="https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Intel | AI Software Engineer Intern | Phoenix, AZ | $133,498.00-$133,502.00 | 2026-12-28 | <a href="https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Semtech | Salesforce QA & Data Analyst Co-Op | CAN - Burlington, ON |  | 2026-12-27 | <a href="https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767" target="_blank" rel="noopener noreferrer">Apply</a> |
 | STMicroelectronics | Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development | Carmel, IN |  | 2026-12-26 | <a href="https://stmicroelectronics.eightfold.ai/careers/job/563637171891598" target="_blank" rel="noopener noreferrer">Apply</a> |
 | STMicroelectronics | Metasurface Spectrometer Proof of Concept Intern - Techno Character. & Modeling | Edinburgh, UK |  | 2026-12-26 | <a href="https://stmicroelectronics.eightfold.ai/careers/job/563637173820470" target="_blank" rel="noopener noreferrer">Apply</a> |
 | STMicroelectronics | Robot Arm Pick-and-Place Methodology Development Including Machine Vision / Triangulation Intern - Techno Character., Modeling | Edinburgh, UK |  | 2026-12-26 | <a href="https://stmicroelectronics.eightfold.ai/careers/job/563637173820832" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -799,8 +792,10 @@ Jump to:
 | Brady | Embedded Firmware Engineer Intern | Lexington, KY |  | 2026-12-25 | <a href="https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Intuitive Machines | Flight Software Intern | Houston, TX |  | 2026-12-25 | <a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&amp;jobId=9207519357554_295&amp;requisitionId=9207519357554_295" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Plexus | Software Engineer Intern - Summer 2027 | Neenah, WI | Hourly Rate: $23 - $27 | 2026-12-25 | <a href="https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Invenergy | Intern, Electrical Engineering (Thermal) | Chicago, IL | $22.00 - $27.00 USD Hourly | 2026-12-25 | <a href="https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Stanford University | Research in Energy of Computing in AI & Scientific Applications Intern | Menlo Park, CA |  | 2026-12-25 | <a href="https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Dedicated Computing | Component Engineering Intern - BOM Change and Lifecycle | Waukesha, WI |  | 2026-12-24 | <a href="https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9" target="_blank" rel="noopener noreferrer">Apply</a> |
+| ZOLL Medical | Software Engineering Intern | Chelmsford, MA |  | 2026-12-24 | <a href="https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Snowflake | Software Engineer Intern - Warsaw Security | PL-Warsaw-Lixa C |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Kepler Communications | Guidance, Navigation and Control Software Intern | Toronto, ON, Canada | $29.75 to $39.00 CAD | 2026-12-23 | <a href="https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply" target="_blank" rel="noopener noreferrer">Apply</a> |
 | SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) | Needham, MA, United States | $27 - $40 USD | 2026-12-23 | <a href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -820,10 +815,11 @@ Jump to:
 
 <a id="summer-2027-fintech"></a>
 
-### Fintech (169)
+### Fintech (159)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| Motorola Solutions | Intern Linux Platform Engineer | Krakow, Poland |  | 2026-12-29 | <a href="https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Krakow-Poland/Intern-Linux-Platform-Engineer_R71531" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Altren AI | AI Data Science Intern | Santa Monica, CA |  | 2026-12-29 | <a href="https://apply.workable.com/altrenai/j/AC536E5EE2/apply" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Archer Daniels Midland | Audit Data Analytics Intern | Decatur, IL | $21 - $24 hourly | 2026-12-29 | <a href="https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&amp;siteid=6007&amp;PageType=JobDetails&amp;jobid=3390907" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Archer Daniels Midland | Power BI & Database Management Intern | Decatur, IL |  | 2026-12-29 | <a href="https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&amp;siteid=6007&amp;PageType=JobDetails&amp;jobid=3397238" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -886,17 +882,6 @@ Jump to:
 | Bank of Montreal | Private Wealth Administrative Assistant - Kelowna BC, Summer 2027 (Co-op/Internship) - 4 months | Kelowna, BC, CAN | $35,500.00 - $60,500.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Kelowna-BC-CAN/Private-Wealth-Administrative-Assistant---Kelowna-BC--Summer-2027--Co-op-Internship----4-months_R260034408-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Private Wealth Administrative Assistant - Vancouver, Summer 2027 (Co-op/Internship) - 4 months | Vancouver, BC, CAN | $33,500.00 - $50,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Vancouver-BC-CAN/Private-Wealth-Administrative-Assistant---Vancouver--Summer-2027--Co-op-Internship----4-months_R260032712" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Asml | Law \| Finance internship: Treasury and Compliance | Veldhoven, Netherlands |  | 2026-12-28 | <a href="https://asml.wd3.myworkdayjobs.com/asmlext1/job/Veldhoven-Netherlands/Law---Finance-internship--Treasury-and-Compliance_J-00358846" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - FCRS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - GPCS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333558-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | S&P Global Energy Summer Intern - (Commercial and CX team) - Houston | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----Houston_333574-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | S&P Global Energy Summer Intern - (Commercial and CX team) - New York | US - NY NYC - 55 WATER ST |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---NY-NYC---55-WATER-ST/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----New-York_333572-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Consulting (IMPACT) - Houston | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Consulting--IMPACT----Houston_333566-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - ETSS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - GPCS (IMPACT) | US - DC - WASHINGTON 1200 G STREET |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Product (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Product--IMPACT-_333565-2" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Upstream (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | Summer Intern - FCRS | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333554-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | Summer Intern - FCRS | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333555-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | ICF International | 2027 Summer Intern, Learning Solutions Designer (Reston, VA) | Reston, VA | $23/hour | 2026-12-28 | <a href="https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Learning-Solutions-Designer--Reston--VA-_R2603779" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern | Toronto, ON, Canada | $40,500.00 - $80,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Business Analyst Co-op Intern - Summer 2027, 4 Months | Toronto, ON, Canada | $55,500.00 - $120,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -996,7 +981,7 @@ Jump to:
 
 <a id="summer-2027-summer"></a>
 
-### Summer (280)
+### Summer (266)
 
 | Company | Role | Location | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +1015,8 @@ Jump to:
 | ARC Resources | Information Management Summer Intern | Calgary, AB, Canada |  | 2026-12-28 | <a href="https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | ARC Resources | Enablement and Reporting Summer Student Intern | Calgary, AB, Canada |  | 2026-12-28 | <a href="https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Manulife | Summer Intern 2027 – General Account Investments Business Architecture | Toronto, Ontario | $48,800.00 CAD - $56,600.00 CAD | 2026-12-28 | <a href="https://manulife.wd3.myworkdayjobs.com/MFCJH_adminJobs/job/Toronto-Ontario/Summer-Intern-2027---General-Account-Investments-Business-Architecture_JR26110296-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Manhattan Associates | CXO Co-Op - Summer (May 2027) | Atlanta, GA |  | 2026-12-28 | <a href="https://manh.wd5.myworkdayjobs.com/campus/job/Atlanta-GA/CXO-Co-Op---Summer--May-2027-_16873" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Rocket Companies | Counterparty Risk Management Intern - Summer 2027 | Detroit, MI |  | 2026-12-28 | <a href="https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Counterparty-Risk-Management-Intern---Summer-2027_R-085691" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Intel | AI Software Engineering Summer Intern | US, Arizona, Phoenix | $133,498.00-$133,502.00 | 2026-12-28 | <a href="https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283" target="_blank" rel="noopener noreferrer">Apply</a> |
-| ABB | Manufacturing Engineering Intern - Summer 2027 | USA, NJ, Hackettstown | $20 - $34 per hour | 2026-12-28 | <a href="https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NJ-Hackettstown/Manufacturing-Engineering-Intern---Summer-2027_JR00044977" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Oclc | Software Engineer Intern | Dublin, OH / Hybrid |  | 2026-12-28 | <a href="https://oclc.wd1.myworkdayjobs.com/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003994" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | AI Intern, Summer 2027 (Internship) - 10 weeks | Chicago, IL, USA | $45,000.00 - $95,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/AI-Intern--Summer-2027--Internship----10-weeks_R260032351-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Personal Banking Associate, Summer 2027 (Co-op/Internship) - 4 months | Vancouver, BC, CAN | $35,500.00 - $65,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Personal-Banking-Associate--Summer-2027--Co-op-Internship----4-months_R260031135-1" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -1080,17 +1063,7 @@ Jump to:
 | Bank of Montreal | Private Wealth Administrative Assistant - Kamloops BC, Summer 2027 (Co-op/Internship) - 4 months | Kamloops, BC, CAN | $33,500.00 - $46,500.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Kamloops-BC-CAN/Private-Wealth-Administrative-Assistant---Kamloops-BC--Summer-2027--Co-op-Internship----4-months_R260034409-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Private Wealth Administrative Assistant - Kelowna BC, Summer 2027 (Co-op/Internship) - 4 months | Kelowna, BC, CAN | $35,500.00 - $60,500.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Kelowna-BC-CAN/Private-Wealth-Administrative-Assistant---Kelowna-BC--Summer-2027--Co-op-Internship----4-months_R260034408-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Private Wealth Administrative Assistant - Vancouver, Summer 2027 (Co-op/Internship) - 4 months | Vancouver, BC, CAN | $33,500.00 - $50,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/Campus/job/Vancouver-BC-CAN/Private-Wealth-Administrative-Assistant---Vancouver--Summer-2027--Co-op-Internship----4-months_R260032712" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - FCRS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---FCRS--IMPACT-_333553" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - GPCS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333558-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | S&P Global Energy Summer Intern - (Commercial and CX team) - Houston | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----Houston_333574-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | S&P Global Energy Summer Intern - (Commercial and CX team) - New York | US - NY NYC - 55 WATER ST |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---NY-NYC---55-WATER-ST/S-P-Global-Energy-Summer-Intern----Commercial-and-CX-team----New-York_333572-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Consulting (IMPACT) - Houston | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Consulting--IMPACT----Houston_333566-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - ETSS (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---ETSS--IMPACT-_333569" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - GPCS (IMPACT) | US - DC - WASHINGTON 1200 G STREET |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---DC---WASHINGTON-1200-G-STREET/XMLNAME-2027-Summer-Intern---GPCS--IMPACT-_333559-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Product (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Product--IMPACT-_333565-2" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | 2027 Summer Intern - Upstream (IMPACT) | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Upstream--IMPACT-_333563-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | Summer Intern - FCRS | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333554-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| S&P Global | Summer Intern - FCRS | US - TX - HOUSTON |  | 2026-12-28 | <a href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333555-1" target="_blank" rel="noopener noreferrer">Apply</a> |
+| TTM Technologies | Mechanical Engineering Intern - Summer 2027 | Syracuse, NY | $33,319 - $49,978 | 2026-12-28 | <a href="https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Mechanical-Engineering-Intern---Summer-2027_R19703" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Ryan | Summer 2027 Intern, Complex Property Tax | Austin TX |  | 2026-12-28 | <a href="https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Austin/Summer-2027-Intern--Complex-Property-Tax_R0020764-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Ryan | Summer 2027 Intern, Real Property Tax | Washington DC | Hourly Salary: $23.70 - $27.50 | 2026-12-28 | <a href="https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Washington/Summer-2027-Intern--Real-Property-Tax_R0020756" target="_blank" rel="noopener noreferrer">Apply</a> |
 | CareSource | 2027 Summer Internship Program - Compliance Analyst | Remote | $42,000.00 - $67,300.00 | 2026-12-28 | <a href="https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Compliance-Analyst_R14109" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -1098,8 +1071,8 @@ Jump to:
 | CareSource | 2027 Summer Internship Program - Internal Audit | Remote | $42,000.00 - $67,300.00 | 2026-12-28 | <a href="https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Internal-Audit_R14355" target="_blank" rel="noopener noreferrer">Apply</a> |
 | CareSource | 2027 Summer Internship Program - IT Encounter modernization and Automation | Remote in USA, Remote | $42,000.00 - $67,300.00 | 2026-12-28 | <a href="https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786" target="_blank" rel="noopener noreferrer">Apply</a> |
 | ICF International | 2027 Summer Intern, Learning Solutions Designer (Reston, VA) | Reston, VA | $23/hour | 2026-12-28 | <a href="https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Learning-Solutions-Designer--Reston--VA-_R2603779" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Draper | Acoustic and Vibration Technologies Intern (Summer 2027) | Cambridge, MA |  | 2026-12-28 | <a href="https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Draper | UI/UX Design Intern (Summer 2027) | Cambridge, MA |  | 2026-12-28 | <a href="https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/UI-UX-Design-Intern--Summer-2027-_JR003179-1" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Draper | Acoustic and Vibration Technologies Intern (Summer 2027) | Cambridge, MA |  | 2026-12-28 | <a href="https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | NVIDIA | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | US, CA, Santa Clara |  | 2026-12-28 | <a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Agile Center of Excellence Co-op Intern | Toronto, ON, Canada | $40,500.00 - $80,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Bank of Montreal | Business Analyst Co-op Intern - Summer 2027, 4 Months | Toronto, ON, Canada | $55,500.00 - $120,000.00 | 2026-12-28 | <a href="https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031168" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -1204,6 +1177,7 @@ Jump to:
 | Siemens | Software Development Intern - LCS | Mason, OH | 18 - 50 per hour | 2026-12-25 | <a href="https://siemens.avature.net/en_US/externaljobs/JobDetail/532095" target="_blank" rel="noopener noreferrer">Apply</a> |
 | TowneBank | Summer Intern - Data | Raleigh, NC, Norfolk, VA |  | 2026-12-25 | <a href="https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Plexus | Software Engineer Intern - Summer 2027 | Neenah, WI | Hourly Rate: $23 - $27 | 2026-12-25 | <a href="https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782" target="_blank" rel="noopener noreferrer">Apply</a> |
+| Invenergy | Intern, Electrical Engineering (Thermal) | Chicago, IL | $22.00 - $27.00 USD Hourly | 2026-12-25 | <a href="https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535-1" target="_blank" rel="noopener noreferrer">Apply</a> |
 | City of New York | Data Science Graduate Intern | New York City, NY, us |  | 2026-12-25 | <a href="https://api.smartrecruiters.com/v1/companies/cityofnewyork/postings/3743990017624281" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Beli | Strategy & Operations Intern - Summer 2027 | New York City |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/Beli/ff684811-8848-42b3-97af-93441379bf81" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Beli | Data Science Intern - Summer 2027 | New York City |  | 2026-12-24 | <a href="https://jobs.ashbyhq.com/Beli/25876312-d48f-4464-bf22-3080b0ed9187" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -1212,8 +1186,6 @@ Jump to:
 | Public Service Enterprise Group | IT Intern - EAPS Integration | Newark, NJ | $ 38,100 - $ 57,200 | 2026-12-24 | <a href="https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Point72 | Quantitative Researcher Intern | London, UK, Paris, France |  | 2026-12-24 | <a href="https://boards.greenhouse.io/point72/jobs/8999284002" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA |  | 2026-12-24 | <a href="https://apply.workable.com/evolv-technology/j/D87892FB3B/apply" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Elevance Health | Summer 2027 Training Coordinator Intern | IN-INDIANAPOLIS, 220 VIRGINIA AVE |  | 2026-12-24 | <a href="https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Summer-2027-Training-Coordinator-Intern_JR215977" target="_blank" rel="noopener noreferrer">Apply</a> |
-| FOX Corporation | Summer 2027 FOX Technology Internship Program - Los Angeles, CA | Los Angeles, California, USA | $20.00-30.00 per hour | 2026-12-24 | <a href="https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Technology-Internship-Program---Los-Angeles--CA_R50033966" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Rocket Companies | Audio Visual Integration Intern - Summer 2027 | Detroit, MI |  | 2026-12-24 | <a href="https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Audio-Visual-Integration-Intern---Summer-2027_R-085543" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Mastercard | Associate Consultant Intern (Strategy & Marketing), Summer 2027 – Athens, Greece | Athens, Greece |  | 2026-12-24 | <a href="https://mastercard.wd1.myworkdayjobs.com/Campus/job/Athens-Greece/Associate-Consultant-Intern--Summer-2027---Athens--Greece_R-287694" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Guardant Health | Software Engineer Intern | Palo Alto, CA |  | 2026-12-24 | <a href="https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1" target="_blank" rel="noopener noreferrer">Apply</a> |
@@ -1242,7 +1214,6 @@ Jump to:
 | Regent | Hydrodynamics Engineering Intern | North Kingstown, Rhode Island, USA |  | 2026-12-23 | <a href="https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Detroit Lions | Summer Video Intern | Allen Park, MI 48101 |  | 2026-12-23 | <a href="https://job-boards.greenhouse.io/detroitlions/jobs/4765085005" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Stv | Civil Engineering Intern - Summer 2027 | Briarcrest Drive, Bryan, Texas | $47,959.00 - $54,498.00 | 2026-12-23 | <a href="https://stvinc.wd5.myworkdayjobs.com/stv/job/Briarcrest-Drive-Bryan-Texas/Civil-Engineering-Intern---Summer-2027_JR6349-1" target="_blank" rel="noopener noreferrer">Apply</a> |
-| Philips | Intern/Co-op - Regulatory Affairs - San Diego, CA - Summer 2027 | San Diego, California, United States | $29.00 to $32.00 | 2026-12-23 | <a href="https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern-Co-op---Regulatory-Affairs---San-Diego--CA---Summer-2027_597863" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Cigna Group | Operations Leadership Development Program (OLDP) Summer Intern | Bloomfield, CT | $25.00/hour | 2026-12-23 | <a href="https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Operations-Leadership-Development-Program--OLDP--Summer-Intern_26015512" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Midwest Heritage | Financial Data Analyst Internship Summer 2027 | West Des Moines, IA, Midwest Heritage, Ep True Parkway, West Des Moines, IA |  | 2026-12-23 | <a href="https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755" target="_blank" rel="noopener noreferrer">Apply</a> |
 | Ruan | Supply Chain Intern - Summer 2027 | Des Moines, IA |  | 2026-12-23 | <a href="https://ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Supply-Chain-Intern---Summer-2027_2026-R318" target="_blank" rel="noopener noreferrer">Apply</a> |
